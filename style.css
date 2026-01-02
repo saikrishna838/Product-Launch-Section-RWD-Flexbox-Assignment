@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #ffdda9;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    /* ✅ Centering container */
+    align-items: center;
+    height: 100vh;
+}
+
+/* ✅ Main Container with Flexbox */
+.product-launch-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* ✅ Added as per test case */
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    max-width: 400px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-image: url('https://assets.ccbp.in/frontend/intermediate-rwd/fairpods-darkpink-bg.png');
+    /* Default for small devices */
+    background-size: cover;
+    background-position: center;
+}
+
+.text-content {
+    padding: 20px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #8e62d9;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 16px;
+    color: #334155;
+    margin-bottom: 20px;
+}
+
+.buy-now-btn {
+    background-color: #8e62d9;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.buy-now-btn:hover {
+    background-color: #6d4fb6;
+}
+
+/* ✅ Image Styling */
+.product-image {
+    width: 180px;
+    /* Default width for small screens */
+    align-self: center;
+    /* Center horizontally */
+    margin-top: 20px;
+}
+
+/* ✅ Media Query for Larger Screens (>=900px) */
+@media (min-width: 900px) {
+    body {
+        background-color: #ffdda9;
+    }
+
+    .product-launch-container {
+        flex-direction: row;
+        text-align: left;
+        max-width: 800px;
+        justify-content: space-between;
+        padding: 40px;
+        background-image: url('https://assets.ccbp.in/frontend/intermediate-rwd/fairpods-blue-bg.png');
+        /* ✅ Background changes */
+    }
+
+    .product-image {
+        width: 300px;
+        /* ✅ Larger image for big screens */
+        margin-top: 0;
+        align-self: flex-start;
+        /* Align to top in larger screens */
+        order: 2;
+        /* ✅ Adjusting order to move image to the right */
+    }
+
+    .text-content {
+        max-width: 50%;
+        order: 1;
+        /* ✅ Adjusting order to move text to the left */
+    }
+}
